@@ -1,0 +1,32 @@
+{
+  "name": "AttendanceRecord",
+  "type": "object",
+  "properties": {
+    "session_id": {
+      "type": "string",
+      "description": "ID of the attendance session"
+    },
+    "session_title": {
+      "type": "string",
+      "description": "Title of the session for export"
+    },
+    "user_name": {
+      "type": "string",
+      "description": "Student full name"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "Student email"
+    },
+    "checked_in_at": {
+      "type": "string",
+      "description": "ISO timestamp of check-in"
+    }
+  },
+  "required": [
+    "session_id",
+    "user_name",
+    "user_email",
+    "checked_in_at"
+  ]
+}

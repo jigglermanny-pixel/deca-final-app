@@ -1,0 +1,57 @@
+{
+  "name": "PointSubmission",
+  "type": "object",
+  "properties": {
+    "activity_type": {
+      "type": "string",
+      "enum": [
+        "Join DECA",
+        "Post about DECA on social media",
+        "Attend Mandatory DECA Meeting",
+        "Create DECA flier",
+        "Participate in a mock Roleplay",
+        "Listen to and critique a member's roleplay",
+        "Meet first draft paper/Slide deadline",
+        "Attend a weekly meeting practice session",
+        "Practice presentation with leadership/advisor/mentor",
+        "Watch DECA training or prep videos + reflection",
+        "Create a video for recruitment",
+        "Take 100-question Practice Test",
+        "Run for State office",
+        "Serve as a mentor",
+        "Compete at district / turn in final paper",
+        "Participate in a community giving event"
+      ]
+    },
+    "points_value": {
+      "type": "number"
+    },
+    "proof_description": {
+      "type": "string",
+      "description": "How they can verify this activity"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "rejected"
+      ],
+      "default": "pending"
+    },
+    "student_name": {
+      "type": "string"
+    },
+    "student_email": {
+      "type": "string"
+    },
+    "advisor_notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "activity_type",
+    "student_name",
+    "student_email"
+  ]
+}

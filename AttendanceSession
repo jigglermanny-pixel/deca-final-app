@@ -1,0 +1,46 @@
+{
+  "name": "AttendanceSession",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Meeting title"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "closed"
+      ],
+      "default": "open"
+    },
+    "current_code": {
+      "type": "string"
+    },
+    "code_expires_at": {
+      "type": "string"
+    },
+    "starts_at": {
+      "type": "string"
+    },
+    "ends_at": {
+      "type": "string"
+    },
+    "check_in_count": {
+      "type": "number",
+      "default": 0
+    },
+    "meeting_notes": {
+      "type": "string",
+      "description": "Notes from the meeting for members who missed it"
+    },
+    "agenda": {
+      "type": "string",
+      "description": "What was covered / agenda items"
+    }
+  },
+  "required": [
+    "title",
+    "status"
+  ]
+}
